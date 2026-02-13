@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">نوور</string>
+    <string name="title_activity_main">نوور</string>
+    <string name="package_name">com.kurdnova.nur</string>
+    <string name="custom_url_scheme">com.kurdnova.nur</string>
+</resources>
