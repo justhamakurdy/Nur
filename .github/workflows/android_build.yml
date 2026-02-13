@@ -4,9 +4,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
-        with: {node-version: 18}
+      - uses: actions/checkout@v4 # تحديث إلى v4
+      - uses: actions/setup-node@v4 # تحديث إلى v4
+        with: {node-version: 20}
       - run: npm install
       - run: npm run build
       - run: npx cap sync android
@@ -16,7 +16,9 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug
       - name: Upload APK
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4 # هذا هو التغيير الأهم لحل المشكلة
         with:
-          name: app-debug.apk
+          name: app-debug
           path: android/app/build/outputs/apk/debug/app-debug.apk
+
+
